@@ -5,3 +5,4 @@
 3. [用户注册](https://github.com/zxlrise/FoodSocial/wiki/3.%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C)
 4. [抢购代金券](https://github.com/zxlrise/FoodSocial/wiki/4.%E6%8A%A2%E8%B4%AD%E4%BB%A3%E9%87%91%E5%88%B8)
 5. [好友功能](https://github.com/zxlrise/FoodSocial/wiki/5.%E5%A5%BD%E5%8F%8B%E5%8A%9F%E8%83%BD)
+6. [Feed功能](https://github.com/zxlrise/FoodSocial/wiki/6.Feed%E5%8A%9F%E8%83%BD)
