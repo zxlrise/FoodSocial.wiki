@@ -7,3 +7,4 @@
 5. [好友功能](https://github.com/zxlrise/FoodSocial/wiki/5.%E5%A5%BD%E5%8F%8B%E5%8A%9F%E8%83%BD)
 6. [Feed功能](https://github.com/zxlrise/FoodSocial/wiki/6.Feed%E5%8A%9F%E8%83%BD)
 7. [用户签到功能](https://github.com/zxlrise/FoodSocial/wiki/7.%E7%94%A8%E6%88%B7%E7%AD%BE%E5%88%B0%E5%8A%9F%E8%83%BD)
+8. [用户积分功能](https://github.com/zxlrise/FoodSocial/wiki/8.%E7%94%A8%E6%88%B7%E7%A7%AF%E5%88%86%E5%8A%9F%E8%83%BD)
